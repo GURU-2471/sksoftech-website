@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 import PageHeader from "@/components/layout/PageHeader";
 import { getProjectsForSite } from "@/lib/data/siteData";
+import { assetPath } from "@/lib/assetPath";
 
 export const metadata: Metadata = {
   title: "Industry Solutions & Projects",
@@ -37,7 +38,7 @@ export default async function ProjectsPage() {
                 }`}
               >
                 <Image
-                  src={project.image}
+                  src={assetPath(project.image)}
                   alt={project.title}
                   fill
                   sizes="(max-width: 1024px) 100vw, 42vw"

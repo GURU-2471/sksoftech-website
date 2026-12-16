@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Calendar, Clock, Share2 } from "lucide-react";
 import type { BlogArticleItem } from "@/lib/data/siteData";
+import { assetPath } from "@/lib/assetPath";
 
 export default function BlogSection({ posts }: { posts: BlogArticleItem[] }) {
   return (
@@ -28,7 +29,7 @@ export default function BlogSection({ posts }: { posts: BlogArticleItem[] }) {
               {/* Image + Floating Category Badge */}
               <div className="relative aspect-[16/10] w-full overflow-hidden">
                 <Image
-                  src={post.image}
+                  src={assetPath(post.image)}
                   alt={post.title}
                   fill
                   sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"

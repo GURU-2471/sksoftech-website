@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, Calendar, Clock } from "lucide-react";
 import { DEFAULT_BLOG_POSTS, getBlogPostsForSite } from "@/lib/data/siteData";
+import { assetPath } from "@/lib/assetPath";
 
 export function generateStaticParams() {
   return DEFAULT_BLOG_POSTS.map((post) => ({ slug: post.slug }));
@@ -68,7 +69,7 @@ export default async function BlogDetailPage({
         </div>
 
         <div className="relative aspect-[16/9] rounded-2xl overflow-hidden shadow-md mb-8">
-          <Image src={post.image} alt={post.title} fill className="object-cover" priority />
+          <Image src={assetPath(post.image)} alt={post.title} fill className="object-cover" priority />
         </div>
 
         <div className="space-y-5 text-slate-700 text-base sm:text-lg leading-relaxed">

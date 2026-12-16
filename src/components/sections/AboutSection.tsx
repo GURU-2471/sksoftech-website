@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { CheckCircle2 } from "lucide-react";
+import { assetPath } from "@/lib/assetPath";
 
 export default function AboutSection() {
   return (
@@ -11,7 +12,7 @@ export default function AboutSection() {
           <div className="lg:col-span-5 relative pb-12 sm:pb-16">
             <div className="relative w-[82%] aspect-[4/3] rounded-2xl overflow-hidden shadow-xl border border-slate-100">
               <Image
-                src="/images/about-1.jpg"
+                src={assetPath("/images/about-1.jpg")}
                 alt="SK Softech engineering and design collaboration"
                 fill
                 sizes="(max-width: 1024px) 82vw, 38vw"
@@ -20,7 +21,7 @@ export default function AboutSection() {
             </div>
             <div className="relative -mt-20 sm:-mt-28 ml-auto w-[72%] aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
               <Image
-                src="/images/about-2.jpg"
+                src={assetPath("/images/about-2.jpg")}
                 alt="Mobile-first storefront and business app layout"
                 fill
                 sizes="(max-width: 1024px) 72vw, 32vw"

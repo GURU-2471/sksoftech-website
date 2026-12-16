@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import type { IndustryProjectItem } from "@/lib/data/siteData";
+import { assetPath } from "@/lib/assetPath";
 
 export default function ProjectsSection({
   projects,
@@ -31,7 +32,7 @@ export default function ProjectsSection({
               <div className="relative z-10 rounded-xl overflow-hidden bg-white shadow-lg border border-slate-100">
                 <div className="relative aspect-[4/3] w-full overflow-hidden">
                   <Image
-                    src={project.image}
+                    src={assetPath(project.image)}
                     alt={project.title}
                     fill
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"

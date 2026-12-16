@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import { assetPath } from "@/lib/assetPath";
 
 const SLIDES = [
   {
@@ -52,7 +53,7 @@ export default function HeroCarousel() {
           }`}
         >
           <Image
-            src={slide.image}
+            src={assetPath(slide.image)}
             alt={slide.alt}
             fill
             priority={index === 0}
