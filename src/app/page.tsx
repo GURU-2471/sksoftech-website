@@ -15,8 +15,6 @@ import {
   getTestimonialsForSite,
 } from "@/lib/data/siteData";
 
-export const revalidate = 60;
-
 export default async function HomePage() {
   const [projects, posts, team, testimonials] = await Promise.all([
     getProjectsForSite(),

@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 import { COMPANY_INFO, DEFAULT_BLOG_POSTS } from "@/lib/data/siteData";
 
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = [
     "",
