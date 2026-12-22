@@ -1,4 +1,4 @@
-import { COMPANY_INFO, HOME_FAQS } from "@/lib/data/siteData";
+import { COMPANY_INFO, HOME_FAQS, SERVICE_CATALOG } from "@/lib/data/siteData";
 
 export default function OrganizationJsonLd() {
   const localBusiness = {
@@ -14,9 +14,31 @@ export default function OrganizationJsonLd() {
       addressRegion: "Maharashtra",
       addressCountry: "IN",
     },
-    areaServed: "India",
+    areaServed: [
+      { "@type": "City", name: "Pune" },
+      { "@type": "Country", name: "India" },
+    ],
+    sameAs: [
+      COMPANY_INFO.domain,
+      COMPANY_INFO.googleReviewsUrl,
+    ],
     description:
       "Websites, E-Commerce Stores, Custom Business Software, SEO/AEO/GEO, Social Media Management, Branding, Reels & Paid Ads in Pune.",
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: "SK Softech Digital Services",
+      itemListElement: SERVICE_CATALOG.map((service, index) => ({
+        "@type": "Offer",
+        position: index + 1,
+        itemOffered: {
+          "@type": "Service",
+          name: service.title,
+          description: service.shortDescription,
+          url: `${COMPANY_INFO.domain}/services#${service.slug}`,
+          areaServed: "India",
+        },
+      })),
+    },
   };
 
   const faqSchema = {

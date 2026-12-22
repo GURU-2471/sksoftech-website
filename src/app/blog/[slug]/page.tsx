@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, Calendar, Clock } from "lucide-react";
-import { DEFAULT_BLOG_POSTS, getBlogPostsForSite } from "@/lib/data/siteData";
+import { COMPANY_INFO, DEFAULT_BLOG_POSTS, getBlogPostsForSite } from "@/lib/data/siteData";
 import { assetPath } from "@/lib/assetPath";
 
 export function generateStaticParams() {
@@ -37,8 +37,22 @@ export default async function BlogDetailPage({
   const post = posts.find((p) => p.slug === slug);
   if (!post) notFound();
 
+  const articleSchema = {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: post.title,
+    description: post.excerpt,
+    author: { "@type": "Organization", name: COMPANY_INFO.name },
+    publisher: { "@type": "Organization", name: COMPANY_INFO.name, url: COMPANY_INFO.domain },
+    mainEntityOfPage: `${COMPANY_INFO.domain}/blog/${post.slug}`,
+  };
+
   return (
     <article className="py-12 sm:py-16 bg-white">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
+      />
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <Link
           href="/blog"
