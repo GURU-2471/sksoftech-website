@@ -152,10 +152,7 @@ export default function Footer() {
             reserved.
           </p>
           <p className="text-slate-400">
-            Crafted in Pune, Maharashtra &bull;{" "}
-            <Link href="/admin/login" className="hover:text-white transition-colors">
-              Admin
-            </Link>
+            Crafted in Pune, Maharashtra
           </p>
         </div>
       </div>
