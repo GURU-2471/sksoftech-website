@@ -80,10 +80,10 @@ export const COMPANY_INFO = {
 };
 
 export const VERIFIED_STATS = [
-  { value: 50, suffix: "+", label: "Projects Delivered Across Industries" },
-  { value: 35, suffix: "+", label: "Businesses Partnering With Us" },
-  { value: 3, suffix: "+", label: "Years of Digital Delivery Experience" },
-  { value: 11, suffix: "", label: "End-to-End Digital Service Verticals" },
+  { value: 5, suffix: "+", label: "Projects Delivered" },
+  { value: 3, suffix: "", label: "Business Partners" },
+  { value: 1, suffix: "+", label: "Years of Experience" },
+  { value: 5, suffix: "+", label: "Core Digital Services" },
 ];
 
 export const SERVICE_PILLARS: {
@@ -651,7 +651,7 @@ export const HOME_FAQS = [
   {
     question: "Do you handle social media, reels, and ads along with websites?",
     answer:
-      "Yes. SK Softech offers 11 end-to-end verticals—websites, e-commerce, custom software, branding, reels/video editing, social media management, SEO/AEO/GEO, Google/Meta Ads, and bundled monthly growth packages.",
+      "Yes. SK Softech offers end-to-end digital services—websites, e-commerce, custom software, branding, reels/video editing, social media management, SEO/AEO/GEO, Google/Meta Ads, and bundled monthly growth packages.",
   },
 ];
 

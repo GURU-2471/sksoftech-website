@@ -76,7 +76,7 @@ export default function ServicesSection() {
             href="/services"
             className="min-h-[48px] px-8 py-3 rounded-full bg-[#219EBC] hover:bg-[#023047] text-white font-semibold text-base transition-colors inline-flex items-center gap-2 shadow-md"
           >
-            <span>Explore All 11 Service Categories</span>
+            <span>Explore All Services</span>
             <ArrowRight className="w-4 h-4" aria-hidden="true" />
           </Link>
         </div>

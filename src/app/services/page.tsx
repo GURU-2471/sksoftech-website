@@ -5,9 +5,9 @@ import ServicesCatalogClient from "@/components/sections/ServicesCatalogClient";
 import { COMPANY_INFO } from "@/lib/data/siteData";
 
 export const metadata: Metadata = {
-  title: "Services — All 11 Digital Verticals",
+  title: "Services — Web, Software & Digital Marketing",
   description:
-    "Explore all 11 SK Softech service categories: Website Development, E-Commerce, Maintenance, Custom Software, Social Media, Graphic Design, Reels, SEO/AEO/GEO, Google/Meta Ads, Content & Monthly Growth Packages.",
+    "Explore SK Softech services: Website Development, E-Commerce, Maintenance, Custom Software, Social Media, Graphic Design, Reels, SEO/AEO/GEO, Google/Meta Ads, Content & Monthly Growth Packages.",
   alternates: { canonical: "/services" },
 };
 
@@ -16,7 +16,7 @@ export default function ServicesPage() {
     <>
       <PageHeader
         title="Our Services"
-        subtitle="All 11 digital service verticals organized clearly across 4 pillars. Choose what fits your business stage and request our full Service & Price Guide."
+        subtitle="Clear, practical digital services organized across 4 core pillars. Choose what fits your business stage and request our full Service & Price Guide."
         breadcrumb="Services"
       />
 

@@ -30,7 +30,7 @@ export default function ServicesCatalogClient() {
               : "bg-slate-100 text-slate-700 hover:bg-slate-200"
           }`}
         >
-          All 11 Services
+          All Services
         </button>
         {SERVICE_PILLARS.map((pillar) => (
           <button

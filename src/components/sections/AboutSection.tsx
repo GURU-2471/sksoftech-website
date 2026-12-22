@@ -52,7 +52,7 @@ export default function AboutSection() {
 
             <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-8">
               {[
-                "11 End-to-End Digital Verticals",
+                "5+ Core Digital Services Under One Roof",
                 "Clear Scope & 1-Business-Day Proposal",
                 "100% Code, Domain & Asset Ownership",
                 "Ethical Marketing — Zero Fake Promises",

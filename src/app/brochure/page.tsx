@@ -16,7 +16,7 @@ export default function BrochurePage() {
     <>
       <PageHeader
         title="SK Softech Service Guide"
-        subtitle="A clean, numbered overview of all 11 digital service verticals—ready to share or print."
+        subtitle="A clean, numbered overview of our digital services—ready to share or print."
         breadcrumb="Service Guide"
       />
 
